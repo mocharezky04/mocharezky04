@@ -4,7 +4,7 @@ Mahasiswa Sistem Informasi yang lagi mendalami cybersecurity, terutama Blue Team
 
 > Fun fact: rada malas, tapi kalau udah fokus bisa produktif.
 
-## 🌐 Kontak
+## 🌐 Connect with me
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mocha.rzy)
 
@@ -14,16 +14,16 @@ Mahasiswa Sistem Informasi yang lagi mendalami cybersecurity, terutama Blue Team
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=mocharezky04&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mocharezky04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mocharezky04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats-eight-theta.vercel.app/api?username=mocharezky04&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=mocharezky04&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mocharezky04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🚀 Lagi Dipelajari
+## 🚀 Currently Learning
 
-- Blue Team cybersecurity: SOC analyst, incident response, threat analysis
-- Python dan tools network security
-- Dasar jaringan lewat Cisco Networking Academy
+- Blue Team cybersecurity: SOC Analyst workflow, incident response, threat analysis
+- Leveling up Python and network security tools
+- Networking fundamentals through Cisco Networking Academy
 
-## 🤝 Kolaborasi
+## 🤝 Let's Collaborate
 
 Terbuka buat diskusi atau proyek kecil seputar security, jaringan, dan Flutter. Kalau mau ngobrol, DM aja lewat Instagram.
